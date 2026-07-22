@@ -1,0 +1,15 @@
+{
+  "name": "dev-workflow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Full-development-cycle workflow with embedded spec verification",
+  "scripts": {
+    "check": "tsx verify-spec-coverage.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0",
+    "@types/node": "^20.0.0"
+  }
+}
